@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+/* Soft pastel background to avoid black */
+body {
+  @apply text-slate-900;
+  background-image: linear-gradient(135deg, #f5f3ff 0%, #ecfeff 50%, #fdf2f8 100%);
+  min-height: 100dvh;
+}
